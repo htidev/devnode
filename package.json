@@ -1,0 +1,8 @@
+{
+    "name": "devnode",
+    "private": true,
+    "version": "24-trixie-v1.0.0",
+    "scripts": {
+        "build": "echo \"Building\" && docker build -t ghcr.io/htidev/devnode:$npm_package_version . && docker push ghcr.io/htidev/devnode:$npm_package_version"
+    }
+}
